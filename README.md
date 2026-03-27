@@ -31,6 +31,7 @@ A full-stack food delivery platform that allows users to browse menus, place ord
 ## 🛠️ Setup Instructions
 
 ### 1️⃣ Clone the repository
+### 2 Save in folder structure same as in my repo
 ```bash
 git clone https://github.com/Sufiyaan21/food-del.git
 cd food-del
